@@ -141,4 +141,4 @@ Now, we compiled the library and generated the necessary files
 (wearable_app.apk and AndroidPlugin.jar)
 ![Generated files](https://github.com/juanpomares/Unity-Wear-Controller/blob/master/Unity%20Plugin/Documentation%20Images/CompilingPlugin/22_ChangingNameSignedWear.png?raw=true)
 
-You can continue to the next step, [Integrating the plugin](../Integrating-the-plugin)
+You can continue to the next step, [Integrating the plugin](./Integrating-the-plugin)

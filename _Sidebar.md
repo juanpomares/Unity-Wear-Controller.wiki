@@ -14,5 +14,5 @@
  * [Modifying the XML files](https://github.com/juanpomares/Unity-Wear-Controller/wiki/Integrating-the-plugin#modifying-the-xml-files)
  * [Next step](https://github.com/juanpomares/Unity-Wear-Controller/wiki/Integrating-the-plugin#next-step)
 
-* [Modifying the versionCode and versionName](...)
+* [Modifying the versionCode and versionName](https://github.com/juanpomares/Unity-Wear-Controller/wiki/Modifying-the-VersionCode-or-VersionName)
 * [Using the plugin](https://github.com/juanpomares/Unity-Wear-Controller/wiki/Using-the-plugin)

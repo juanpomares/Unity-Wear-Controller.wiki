@@ -5,10 +5,8 @@ Following this simple steps, you can integrate the created plugin to Unity proje
 
 ##Modifying the Player Settings
 
-##Copying the neccesary files
+##Copying the necessary files
 
 ##Modifying the XML files
-
-##Modifying the VersionName and VersionCode
 
 ##Next step

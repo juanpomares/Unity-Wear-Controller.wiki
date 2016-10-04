@@ -8,7 +8,6 @@
  * [Next step](https://github.com/juanpomares/Unity-Wear-Controller/wiki/Creating-the-plugin#next-step)
 
 * [Integrating the plugin](https://github.com/juanpomares/Unity-Wear-Controller/wiki/Integrating-the-plugin)
- * [Previous step results](https://github.com/juanpomares/Unity-Wear-Controller/wiki/Integrating-the-plugin#previous-step-results)
  * [Modifying the Player Settings](https://github.com/juanpomares/Unity-Wear-Controller/wiki/Integrating-the-plugin#modifying-the-player-settings)
  * [Copying the necessary](https://github.com/juanpomares/Unity-Wear-Controller/wiki/Integrating-the-plugin#copying-the-necessary-files)
  * [Modifying the XML files](https://github.com/juanpomares/Unity-Wear-Controller/wiki/Integrating-the-plugin#modifying-the-xml-files)

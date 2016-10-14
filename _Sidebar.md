@@ -15,4 +15,4 @@
 
 * [Modifying the versionCode and versionName](https://github.com/juanpomares/Unity-Wear-Controller/wiki/Modifying-the-VersionCode-or-VersionName)
 * [Using the plugin](https://github.com/juanpomares/Unity-Wear-Controller/wiki/Using-the-plugin)
- * [API reference](https://github.com/juanpomares/Unity-Wear-Controller/wiki/Using-the-plugin)
+ * [API reference](https://github.com/juanpomares/Unity-Wear-Controller/wiki/Api-reference)

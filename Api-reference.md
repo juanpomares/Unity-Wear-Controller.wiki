@@ -1,6 +1,15 @@
 #Api reference
 In this section, you can see all the methods you can invoke from Unity and the results.
 
+
+##Opening and closing the wear app
+`void OpenWearableApp()`             
+`void CloseWearableApp()`     
+```diff
+- ....TODO.....
+```
+
+
 ##Creating toast in mobile
 `void createShortToast(String message)`     
 `void createLongToast(String message)`      
@@ -22,12 +31,6 @@ The difference between the methods is the duration of the Toast.
 Example:            
 `currentActivity.Call("createShortToastWear", "Hello World!!")`
 
-##Opening and closing the wear app
-`void OpenWearableApp()`             
-`void CloseWearableApp()`     
-```diff
-- ....TODO.....
-```
 
 
 ##Changing Wear Interface
@@ -72,10 +75,11 @@ Example:
 `float[] getJoystickValues()
 `     
 
-Using this method, you can receive the normalized joystick values.   
-```diff
-- ....TODO- Add image normalized joystick values.....
-```     
+Using this method, you can receive the normalized joystick values.      
+
+![Joystick normalized values](https://github.com/juanpomares/Unity-Wear-Controller/blob/master/Unity%20Plugin/Documentation%20Images/AndroidWearViews/JoystickNormalizedValues.png?raw=true)   
+
+
 Example:            
 `float[] jvalues=currentActivity.Call<float[]>("getJoystickValues");`                       
 `float x= jvalues[0], y= jvalues[1];`

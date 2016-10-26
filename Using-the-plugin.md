@@ -5,7 +5,9 @@ Now, let's use it.
 
 ##Obtaining an instance of the activity
 First of all....
-
+```diff
+- ....TODO.....
+```
 
 ##Interface to communicate to the plugin
-See the Api section.
+See the [Api section](./Api-reference).

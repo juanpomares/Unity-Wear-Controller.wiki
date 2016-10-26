@@ -1,20 +1,23 @@
 #Api reference
-In this section, you can see all the methods you can invoke from Unity and the results.
+In this section, you can see all the methods you can invoke from Unity and how to use them.
 
 
 ##Opening and closing the wear app
 `void OpenWearableApp()`             
-`void CloseWearableApp()`     
-```diff
-- ....TODO.....
-```
+`void CloseWearableApp()`   
+
+Using these methods, you can open or close the smartwatch app.
+These methods are automatically invoked when opening and closing the phone application
+
+Example:            
+`currentActivity.Call("OpenWearableApp")`
 
 
 ##Creating toast in mobile
 `void createShortToast(String message)`     
 `void createLongToast(String message)`      
 
-Using this methods, you can create a Toast in the mobile, as a param receive the message to show.          
+Using these methods, you can create a Toast in the mobile, as a param receive the message to show.          
 The difference between the methods is the duration of the Toast.
 Example:            
 `currentActivity.Call("createShortToast", "Hello World!!")`
@@ -25,7 +28,7 @@ Example:
 `void createLongToastWear(String message)`
      
 
-Using this methods, you can create a Toast in the wear, as a param receive the message to show.             
+Using these methods, you can create a Toast in the wear, as a param receive the message to show.             
 The difference between the methods is the duration of the Toast.
            
 Example:            
@@ -87,9 +90,13 @@ Example:
 ##Activing or Desactiving the orientation
 `public void ActiveOrientationSensors()`     
 `public void DeActiveOrientationSensors()`
-```diff
-- ....TODO.....
-```
+
+Using this methods, you can active or desactive orientation sensors. If you active it, remember
+if you activate them, remember to switch off(calling DeActiveOrientationSensors) when you don't need in order to save battery.
+
+Example:            
+`currentActivity.Call("ActiveOrientationSensors");`  
+
 
 ##Getting the orientation values
 `float[] getOrientationValues()`     

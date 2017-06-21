@@ -1,13 +1,13 @@
-#Integrating the plugin
+# Integrating the plugin
 Following this simple steps, you can integrate the created plugin to Unity project.
 
-##Creating the Unity project
+## Creating the Unity project
 First of all, we need a Unity project.       
 At the ‘Build Settings’, switch to Android Platform and click to ‘Player Setting…’.
 
 ![Selecting platform](https://github.com/juanpomares/Unity-Wear-Controller/blob/master/Unity%20Plugin/Documentation%20Images/IntegratingPlugin/0_SwitchingPlaftorm.png?raw=true)
 
-##Modifying the Player Settings
+## Modifying the Player Settings
 Change the “Minimum API Level” and the “Bundle Identifier”.
 Use the same values specified before in the library.
 
@@ -19,7 +19,7 @@ In the Publishing Settings, specify the same Keystore, alias and pasword used to
 ![Specifying the keystore](https://github.com/juanpomares/Unity-Wear-Controller/blob/master/Unity%20Plugin/Documentation%20Images/IntegratingPlugin/1_SpecifyingKeyStore.png?raw=true)
 
 
-##Copying the necessary files
+## Copying the necessary files
 Copy the files located in “Plugins Files.zip\Unity Assets” to the Assets of the Unity project.
 
 ![Copying assets](https://github.com/juanpomares/Unity-Wear-Controller/blob/master/Unity%20Plugin/Documentation%20Images/IntegratingPlugin/3_CopyingAssets.png?raw=true)
@@ -37,12 +37,12 @@ Copy your wearable app created before to this directory.
 ![Copying Wear APK](https://github.com/juanpomares/Unity-Wear-Controller/blob/master/Unity%20Plugin/Documentation%20Images/IntegratingPlugin/5_CopyingWearApk.png?raw=true)
 
 
-##Modifying XML files
+## Modifying XML files
 In the ‘Plugins/Android/AndroidManifes.xml’ and ‘Plugins/Android/res/xml/wearable_app_desc.xml’, change '`*your.package.name*`' to the package name.
 
 ![Modifying XML files](https://github.com/juanpomares/Unity-Wear-Controller/blob/master/Unity%20Plugin/Documentation%20Images/IntegratingPlugin/6_ModifyingXML.png?raw=true)
 
 
-##Next step
+## Next step
 Until now, you have created and integrated the plugin to the Unity project.      
 You can continue to the next step, [Using the plugin](./Using-the-plugin)

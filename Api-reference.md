@@ -1,8 +1,8 @@
-#Api reference
+# Api reference
 In this section, you can see all the methods you can invoke from Unity and how to use them.
 
 
-##Opening and closing the wear app
+## Opening and closing the wear app
 `void OpenWearableApp()`             
 `void CloseWearableApp()`   
 
@@ -13,7 +13,7 @@ Example:
 `currentActivity.Call("OpenWearableApp")`
 
 
-##Creating toast in mobile
+## Creating toast in mobile
 `void createShortToast(String message)`     
 `void createLongToast(String message)`      
 
@@ -23,7 +23,7 @@ Example:
 `currentActivity.Call("createShortToast", "Hello World!!")`
 
 
-##Creating toast in wear
+## Creating toast in wear
 `void createShortToastWear(String message)`               
 `void createLongToastWear(String message)`
      
@@ -36,7 +36,7 @@ Example:
 
 
 
-##Changing Wear Interface
+## Changing Wear Interface
 `void setWearInterface(String IDView)`
 
 This method change the wear view, as a param receive the ID of the view desired.    
@@ -54,7 +54,7 @@ If the IDView is different to all previous ID's, the view in the wear will be a 
 Example:            
 `currentActivity.Call("setWearInterface", "Read the instructions.\nTap the screen to continue")`
 
-##Getting the current wear interface ID
+## Getting the current wear interface ID
 `String getWearInterface()`         
 
 Using this method, you get the id of the current wear view.
@@ -62,7 +62,7 @@ Using this method, you get the id of the current wear view.
 Example:            
 `string button=currentActivity.Call<string>("getWearInterface")`
 
-##Getting the button pressed
+## Getting the button pressed
 `String getButtonPressed()`     
 
 Using this method, you can receive the button currently pressed.       
@@ -74,7 +74,7 @@ Example:
 `string button=currentActivity.Call<string>("getButtonPressed")`
 
 
-##Getting the joystick values
+## Getting the joystick values
 `float[] getJoystickValues()
 `     
 
@@ -87,7 +87,7 @@ Example:
 `float[] jvalues=currentActivity.Call<float[]>("getJoystickValues");`                       
 `float x= jvalues[0], y= jvalues[1];`
 
-##Activing or Desactiving the orientation
+## Activing or Deactiving the orientation
 `public void ActiveOrientationSensors()`     
 `public void DeActiveOrientationSensors()`
 
@@ -98,7 +98,7 @@ Example:
 `currentActivity.Call("ActiveOrientationSensors");`  
 
 
-##Getting the orientation values
+## Getting the orientation values
 `float[] getOrientationValues()`     
 
 Using this method, you can receive the orientation values in radians.   
@@ -107,7 +107,7 @@ Example:
 `float[] orientation=currentActivity.Call<float[]>("getOrientationValues");`    
 `float yaw = orientation[0], pitch = orientation[1], roll = orientation[2];`
 
-##Adding listeners
+## Adding listeners
 `void addJoystickListener(String object, String function)`                
 `void addButtonPressListener(String object, String function)`             
 `void addButtonReleaseListener(String object, String function)`        
@@ -120,7 +120,7 @@ Example:
 ```
 
 
-##Removing listeners
+## Removing listeners
 `void removeJoystickListener(String object)`                
 `void removeButtonPressListener(String object)`             
 `void removeButtonReleaseListener(String object)`        
@@ -134,7 +134,7 @@ Example:
 
 
 
-##Removing all listeners
+## Removing all listeners
 `void removeListeners(String object)`             
 `void ClearAllUnityListeners()`     
 ```diff

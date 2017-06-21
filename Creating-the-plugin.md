@@ -1,7 +1,7 @@
-#Creating the plugin
+# Creating the plugin
 Following this simple steps, you can created the plugin.
 
-##Obtaining the necessary files
+## Obtaining the necessary files
 
 First of all, we need the plugin’s files(java and resources). Those files are in a [directory of this repository](https://git.io/vPLEq)
 
@@ -13,7 +13,7 @@ When you click the link(marked in red) in the README, all necessary files are do
 
 ![Downloaded Files](https://github.com/juanpomares/Unity-Wear-Controller/blob/master/Unity%20Plugin/Documentation%20Images/CompilingPlugin/1_FilesDownloaded.png?raw=true)
 
-##Creating the Android Studio project
+## Creating the Android Studio project
 
 Now, we have to create an Android Studio Project. Enter the ‘Application name’ and ‘Company Domain’ you wanted.
 
@@ -39,7 +39,7 @@ Now, we have an empty project with two modules (mobile and wear).
 
 ![Created Proejct](https://github.com/juanpomares/Unity-Wear-Controller/blob/master/Unity%20Plugin/Documentation%20Images/CompilingPlugin/5_CreatedProject.png?raw=true)
 
-##Modifying the mobile module
+## Modifying the mobile module
 
 Copy the java files located in “Plugins Files.zip\mobile\java” to the mobile module of the project.
 
@@ -81,7 +81,7 @@ Right now, we have the jar library. Later, this library will be used in Unity.
 
 
 
-##Modifying the wear module
+## Modifying the wear module
 
 Copy the java files located in “Plugins Files.zip\wear\java” to the wear module of the project.
 
@@ -135,7 +135,7 @@ Change the name to  ‘wearable_app.apk’.
 
 
 
-##Next step
+## Next step
 
 Now, we compiled the library and generated the necessary files
 (wearable_app.apk and AndroidPlugin.jar)
